@@ -4,7 +4,7 @@ Un Snake premium para Android con estética neón, escrito en Java nativo con Ca
 
 ## 📥 Descargar
 
-👉 **[Descargar el último APK](https://github.com/pedro2213195743-del/serpentia/releases/latest/download/Serpentia.apk)**
+👉 **[Descargar el último APK](https://github.com/pedro2213195743-del/serpentia/raw/main/apk/Serpentia.apk)**
 
 Ábrelo en tu móvil y permite *instalar apps de origen desconocido*. Requiere Android 8.0+.
 

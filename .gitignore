@@ -3,3 +3,4 @@ build/
 *.keystore
 Serpentia.apk
 *.idsig
+!apk/Serpentia.apk
